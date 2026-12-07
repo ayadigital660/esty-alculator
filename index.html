@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+        <html>
+          <head>
+            <title data-id="th-modified">Web Page</title>
+            
+          <meta property="og:title" content="Web Page" data-id="th-modified" ><meta name="description" content="code" data-id="th-modified" ><meta property="og:description" content="code" data-id="th-modified" ><meta property="og:image" content="https://tiiny.host/assets/logo-purple-bg.png" data-id="th-modified" ><meta property="og:image:width" content="1501" data-id="th-modified" ><meta property="og:image:height" content="1501" data-id="th-modified" ><meta property="og:image:type" content="image/png" data-id="th-modified" ><meta property="og:url" content="https://peach-meredithe-38.tiiny.site/" data-id="th-modified" ><meta property="og:type" content="website" data-id="th-modified" ><script defer data-domain="peach-meredithe-38.tiiny.site" src="https://analytics.tiiny.net/js/plausible.js"></script><script type="text/javascript" src="https://tiiny.host/ad-script.js"></script></head>
+          <body>
+            <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Etsy Fee & Profit Calculator (2026 Updated)</title>
+    <meta name="description" content="Calculate your exact Etsy seller fees, net profit, and profit margin instantly with our free 2026 Etsy Fee Calculator.">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: #f4f6f9; color: #1e293b; line-height: 1.6; padding: 20px; }
+        .container { max-width: 750px; margin: 20px auto; }
+        .header { text-align: center; margin-bottom: 30px; }
+        .header h1 { font-size: 2rem; color: #0f172a; margin-bottom: 8px; }
+        .header p { color: #64748b; font-size: 1.05rem; }
+        .card { background: #ffffff; border-radius: 16px; padding: 30px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); border: 1px solid #e2e8f0; }
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+        label { display: block; font-size: 0.9rem; font-weight: 600; color: #334155; margin-bottom: 6px; }
+        input[type="number"] { width: 100%; padding: 12px; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 1rem; outline: none; transition: 0.2s; }
+        input[type="number"]:focus { border-color: #f97316; }
+        .checkbox-group { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; margin-top: 5px; }
+        .checkbox-group input { width: 18px; height: 18px; accent-color: #f97316; cursor: pointer; }
+        .btn { width: 100%; background: #f97316; color: white; border: none; padding: 15px; font-size: 1.1rem; font-weight: 700; border-radius: 12px; cursor: pointer; margin-top: 25px; transition: 0.2s; }
+        .btn:hover { background: #ea580c; }
+        .results { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 30px; padding-top: 25px; border-top: 1px solid #e2e8f0; text-align: center; }
+        @media (max-width: 600px) { .results { grid-template-columns: 1fr; } }
+        .res-box { background: #f8fafc; padding: 15px; border-radius: 12px; border: 1px solid #e2e8f0; }
+        .res-box.green { background: #f0fdf4; border-color: #bbf7d0; }
+        .res-title { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b; font-weight: 700; }
+        .res-val { font-size: 1.6rem; font-weight: 800; margin-top: 5px; }
+        .red-text { color: #dc2626; }
+        .green-text { color: #16a34a; }
+        .dark-text { color: #0f172a; }
+        .ad-space { margin: 25px 0; text-align: center; min-height: 90px; display: flex; align-items: center; justify-content: center; }
+        .guide { background: #ffffff; border-radius: 16px; padding: 30px; margin-top: 30px; border: 1px solid #e2e8f0; }
+        .guide h2 { font-size: 1.4rem; color: #0f172a; margin-bottom: 12px; }
+        .guide h3 { font-size: 1.15rem; color: #1e293b; margin: 18px 0 8px; }
+        .guide p, .guide li { color: #475569; margin-bottom: 10px; font-size: 0.98rem; }
+        .guide ul { padding-left: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Etsy Fee & Profit Calculator</h1>
+        <p>Calculate exact listing fees, transaction fees, and net profit in seconds.</p>
+    </div>
+
+    <!-- مكان الإعلان العلوي -->
+    <div class="ad-space" id="ad-top"></div>
+
+    <div class="card">
+        <div class="grid">
+            <div>
+                <label>Item Sale Price ($)</label>
+                <input type="number" id="salePrice" value="25.00" step="0.01" oninput="calculateEtsy()">
+            </div>
+            <div>
+                <label>Shipping Charged to Buyer ($)</label>
+                <input type="number" id="shippingCharge" value="5.00" step="0.01" oninput="calculateEtsy()">
+            </div>
+            <div>
+                <label>Item Cost / Production ($)</label>
+                <input type="number" id="itemCost" value="8.00" step="0.01" oninput="calculateEtsy()">
+            </div>
+            <div>
+                <label>Your Shipping Cost ($)</label>
+                <input type="number" id="shippingCost" value="4.00" step="0.01" oninput="calculateEtsy()">
+            </div>
+            <div class="checkbox-group">
+                <input type="checkbox" id="offsiteAds" onchange="calculateEtsy()">
+                <label for="offsiteAds" style="margin:0; cursor:pointer;">Include Offsite Ads Fee (15%)</label>
+            </div>
+        </div>
+
+        <button class="btn" onclick="calculateEtsy()">Calculate Profit</button>
+
+        <div class="results">
+            <div class="res-box">
+                <div class="res-title">Total Etsy Fees</div>
+                <div class="res-val red-text" id="totalFees">$0.00</div>
+            </div>
+            <div class="res-box green">
+                <div class="res-title" style="color:#15803d;">Net Profit</div>
+                <div class="res-val green-text" id="netProfit">$0.00</div>
+            </div>
+            <div class="res-box">
+                <div class="res-title">Profit Margin</div>
+                <div class="res-val dark-text" id="profitMargin">0%</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- مكان الإعلان السفلي -->
+    <div class="ad-space" id="ad-bottom"></div>
+
+    <div class="guide">
+        <h2>How Etsy Seller Fees Are Calculated (2026)</h2>
+        <p>Understanding your exact profit margin is essential before listing any digital or physical product on Etsy. Every sale includes a standard <strong>$0.20 listing fee</strong>, a <strong>6.5% transaction fee</strong> applied to the total order amount (including shipping), and a payment processing fee (typically <strong>3% + $0.25</strong> in the US).</p>
+        <h3>Tips to Maximize Your Etsy Profit</h3>
+        <ul>
+            <li><strong>Bundle your products:</strong> Selling digital bundles increases your average order value while only paying the $0.20 listing fee once.</li>
+            <li><strong>Factor in shipping:</strong> Etsy charges transaction fees on shipping costs too, so always include shipping in your pricing strategy.</li>
+            <li><strong>Track Offsite Ads:</strong> If a buyer clicks an Etsy ad on Google or social media and buys within 30 days, an extra 12% to 15% fee applies.</li>
+        </ul>
+    </div>
+</div>
+
+<script>
+    function calculateEtsy() {
+        const price = parseFloat(document.getElementById('salePrice').value) || 0;
+        const shipCharge = parseFloat(document.getElementById('shippingCharge').value) || 0;
+        const cost = parseFloat(document.getElementById('itemCost').value) || 0;
+        const shipCost = parseFloat(document.getElementById('shippingCost').value) || 0;
+        const offsite = document.getElementById('offsiteAds').checked;
+
+        const totalRevenue = price + shipCharge;
+        const listingFee = 0.20;
+        const transactionFee = totalRevenue * 0.065;
+        const processingFee = (totalRevenue * 0.03) + 0.25;
+        const offsiteFee = offsite ? (totalRevenue * 0.15) : 0;
+
+        const fees = listingFee + transactionFee + processingFee + offsiteFee;
+        const profit = totalRevenue - fees - cost - shipCost;
+        const margin = totalRevenue > 0 ? ((profit / totalRevenue) * 100).toFixed(1) : 0;
+
+        document.getElementById('totalFees').innerText = '$' + fees.toFixed(2);
+        document.getElementById('netProfit').innerText = '$' + profit.toFixed(2);
+        document.getElementById('profitMargin').innerText = margin + '%';
+    }
+    window.onload = calculateEtsy;
+</script>
+</body>
+</html>
+
+          </body>
+        </html>
